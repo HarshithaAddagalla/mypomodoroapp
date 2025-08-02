@@ -1,0 +1,118 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-image: url("Anime2.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 100vh;
+  font-family: 'Segoe UI', sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  transition: background-image 0.5s ease-in-out;
+}
+
+/* Styled dropdown */
+.background-selector {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  color: white;
+  background-color: rgba(0,0,0,0.4);
+  padding: 10px 15px;
+  border-radius: 12px;
+  font-size: 14px;
+  box-shadow: 0 0 8px pink;
+  backdrop-filter: blur(5px);
+}
+
+.background-selector select {
+  background-color: #fff0f5;
+  color: #333;
+  border: none;
+  border-radius: 8px;
+  padding: 6px;
+  margin-left: 8px;
+  font-size: 14px;
+}
+
+.timer-ui {
+  background-color: rgba(0, 0, 0, 0.4);
+  padding: 25px 30px;
+  border-radius: 120px;
+  box-shadow: 0 0 12px rgba(255, 192, 203, 0.7);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  text-align: center;
+  max-width: 1300px;
+  color: white;
+}
+
+#timer {
+  font-size: 40px;
+  font-weight: bold;
+  color: #ffdee9;
+  text-shadow: 0 0 10px #ffaec9;
+  margin: 20px 0;
+}
+
+input {
+  padding: 6px;
+  width: 60px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: none;
+  text-align: center;
+  margin: 5px;
+  background-color: #fff8fb;
+  color: #000;
+}
+
+button {
+  padding: 10px 16px;
+  margin: 8px 4px;
+  background-color: #ffaec9;
+  border: none;
+  color: #000;
+  border-radius: 10px;
+  font-weight: bold;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #ffc0cb;
+}
+
+.music-btn {
+  position: absolute;
+  top: 220px;
+  right: 20px;
+  padding: 8px 12px;
+  background: rgba(255, 255, 255, 0.7);
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.music-btn:hover {
+  background: rgba(255, 255, 255, 1);
+}
+.quote-box {
+  margin-top: 20px;
+  font-style: italic;
+  color: #fff;
+  text-align: center;
+  font-size: 1.2rem;
+  background: rgba(0, 0, 0, 0.4);
+  padding: 10px 20px;
+  border-radius: 12px;
+  max-width: 80%;
+  margin-left: auto;
+  margin-right: auto;
+}

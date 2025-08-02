@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>🌸My Little Pomodoro🌸</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <div class="timer-ui">
+    <label for="minutes">Minutes:</label>
+    <input type="number" id="minutes" value="25" />
+    <div id="timer">25:00</div>
+    <button onclick="startTimer()">Start</button>
+    <button onclick="resetTimer()">Reset</button>
+  </div>
+
+  <div class="background-selector">
+    <label for="bgSelect">Choose Your Vibe ✨:</label>
+    <select id="bgSelect" onchange="changeBackground()">
+      <option value="1">Sky</option>
+      <option value="2">Anime</option>
+      <option value="3">Punk</option>
+    </select>
+  </div>
+  
+  <div class="quote-box" id="quoteBox">✨ Loading quote...</div>
+
+  <!-- Background Music -->
+<audio id="bgMusic" loop>
+  <source src="music/lofi1.mp3" type="audio/mp3">
+  Your browser does not support the audio tag.
+</audio>
+<button onclick="toggleMusic()" class="music-btn">🎵 Toggle Music</button>
+
+
+  <script src="index.js"></script>
+</body>
+</html>
